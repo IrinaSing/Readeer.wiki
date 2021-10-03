@@ -48,4 +48,5 @@ Agenda: See if everyone is on track, resolve any blockers.
 # Tools
 
 Day to day communication: Slack #class13-14-fp-1
+
 Zoom: The link will be posted on Slack.
