@@ -1,3 +1,9 @@
+# Sunday's
+
+Each week we review if we can meet in person in Brussels.
+
+10th of October: Meeting in Brussels
+
 # Availability
 
 
