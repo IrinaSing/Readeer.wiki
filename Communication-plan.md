@@ -26,11 +26,16 @@ Project idea
 Agenda: Decide on the project idea.
 
 
+***
+
+
 Weekly Planning meeting
 
 Sunday after class
 
 Agenda: Plan and set goals for the rest of the week.
+
+***
 
 Standup
 
