@@ -20,16 +20,25 @@ Irina | 13:00-21:00 | 16:00-21:00 | 09:00-17:00 | 13:00-21:00 |09:00-21:00 | 09:
 # Meetings
 
 Project idea
+
 4/10/2021 - 18:00 
+
 Agenda: Decide on the project idea.
 
+
 Weekly Planning meeting
+
 Sunday after class
+
 Agenda: Plan and set goals for the rest of the week.
 
 Standup
+
 Each Thursday - 18:00
+
 Agenda: See if everyone is on track, resolve any blockers.
+
+
 
 # Tools
 
