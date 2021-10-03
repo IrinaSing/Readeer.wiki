@@ -4,7 +4,7 @@
   - [ ] give it a good name
   - [ ] set your logo as the avatar
   - [ ] a good description
-- [ ] [A communication plan](https://github.com/IrinaSing/final-project/wiki/Communication-plan)
+- [x] [A communication plan](https://github.com/IrinaSing/final-project/wiki/Communication-plan)
 - [ ] [A project README]()
 - [ ] [Project Constraints]()
 - [ ] [User Interviews]()
