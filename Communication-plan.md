@@ -1,8 +1,8 @@
 # Availability
 
 
-Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | 
------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
+------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 Anthony | Content cell 2 | 
 Fatih | Content column 2 |
 Erkam |  |
