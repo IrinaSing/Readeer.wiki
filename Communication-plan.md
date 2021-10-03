@@ -3,7 +3,7 @@
 
 Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-Anthony | 9 - 18 (asynchronous) | 9 - 18 (asynchronous) | 9 - 18 (asynchronous) | 9 - 18 (asynchronous) | 9 - 18 (asynchronous) | 9 - 18 (asynchronous) | 9 - 18 (asynchronous) | 9 - 16 | 
+Anthony | 9 - 18h (asynchronous) | 9 - 18h (asynchronous) | 9 - 18h (asynchronous) | 9 - 18h (asynchronous) | 9 - 18h (asynchronous) | 9 - 18h (asynchronous) | 9 - 18 (asynchronous) | 9 - 16 | 
 Fatih | Content column 2 |
 Erkam | 13-15, 19-21 | 13-14.30, 19-21 |14-17, 19-21 |13-15, 19-21 |13-14.30, 19-21 | 9-18| 11-18
 Sheyla | 17h - 20h | 17h - 20h | 17h - 20h | 17h - 20h | 17h - 20h | 15h - 18h  | 16h - 18h
