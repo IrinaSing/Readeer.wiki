@@ -8,7 +8,7 @@
 
 - Saban
 - Irina (Focus)
-- Shelya
+- Sheyla
 - Furkan
 - Fatih
 
