@@ -1,4 +1,4 @@
-# Communication plan
+# Availability
 
 
 Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | 
