@@ -9,4 +9,4 @@ Erkam | 13-15, 19-21 | 13-14.30, 19-21 |14-17, 19-21 |13-15, 19-21 |13-14.30, 19
 Sheyla | Content column 2 |
 Furkan | Content column 2 |
 Saban | Content column 2 |
-Irina | Content column 2 |
+Irina | 13:00-21:00 | 16:00-21:00 | 09:00-17:00 | 13:00-21:00 |09:00-21:00 | 09:00-21:00 | 09:00-21:00 |
