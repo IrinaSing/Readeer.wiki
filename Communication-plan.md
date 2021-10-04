@@ -10,7 +10,7 @@ Each week we review if we can meet in person in Brussels.
 Name | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 ------------ | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 Anthony | 9 - 18h (asynchronous) | 9 - 18h (asynchronous) | 9 - 18h (asynchronous) | 9 - 18h (asynchronous) | 9 - 18h (asynchronous) | 9 - 18h (asynchronous) | 9h - 16h | 
-Fatih | 18 - 21 | 18 - 21 | 14 - 21 | 18 - 21 | 18 - 21 | 14 - 21 | 18 - 21 
+Fatih | 18 - 21 | 18 - 21 | 14 - 21 | 20 - 22 | 19 - 22 | 14 - 21 | 18 - 21 
 Erkam | 13-15, 19-21 | 13-14.30, 19-21 |14-17, 19-21 |13-15, 19-21 |13-14.30, 19-21 | 9-18| 11-18
 Sheyla | 17h - 20h | 17h - 20h | 17h - 20h | 17h - 20h | 17h - 20h | 15h - 18h  | 16h - 18h
 Furkan | Content column 2 |
