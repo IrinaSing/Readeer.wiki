@@ -9,4 +9,4 @@
 - [ ] [Project Constraints]()
 - [ ] [User Interviews]()
 - [ ] [User Personas]()
-- [ ] [Team Roles]()
+- [x] [Team Roles]()
