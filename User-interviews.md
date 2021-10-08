@@ -1,5 +1,3 @@
-# User interviews
-
 Our team conducted a survey about reading and book exchange among friends and acquaintances who have children.
 
 ### Are modern children still into books?
