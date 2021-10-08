@@ -12,7 +12,10 @@ Good news! Absolute majority of respondents (91,7) replied that their children l
 * do not keep a track of the book they lend. 
 
 Absolute majority (83 %) find it a good idea if their children exchange with their peers.
-Among reasons:
-* children will learn to share with others (most popular answer);
+**Among reasons:**
+* children will learn to share with others (found in all respondents 'answers);
 * it will help children to discover common interests;
 * economy on buying books.
+
+### Books in a family's mother tongue
+Majority of interviewed parents came to Belgium from another countries. The survey showed that it is difficult for them to find books in mother tongue in a new country for their children. 
