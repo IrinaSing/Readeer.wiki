@@ -18,7 +18,7 @@ Absolute majority (83 %) find it a good idea if their children exchange with the
 * economy on buying books.
 
 ### Books in a family's mother tongue
-Majority of interviewed parents came to Belgium from another countries. The survey showed that it is difficult for them to find books in mother tongue in a new country for their children. 
+Majority of interviewed parents came to Belgium from other countries. The survey showed that it is difficult for them to find children's books in mother tongue in a new country. 
 
 ### Advanced kids
 Around 67% of modern children use smartphone, tablet or a computer (their own or parents').
