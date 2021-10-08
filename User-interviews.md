@@ -11,7 +11,7 @@ Good news! Absolute majority of respondents (91,7) replied that their children l
 
 Absolute majority (83 %) find it a good idea if their children exchange with their peers. 
 **Among reasons:**
-* children will learn to share with others (found in all respondents 'answers);
+* children will learn to share with others (found in almost all respondents 'answers);
 * it will help children to discover common interests;
 * economy on buying books.
 
