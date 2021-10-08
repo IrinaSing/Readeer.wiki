@@ -24,6 +24,6 @@ Majority of interviewed parents came to Belgium from other countries. The survey
 Around 67% of modern children use smartphone, tablet or a computer (their own or parents').
 
 ### Safety
-More than a half of parents (65%) are not ready to allow their child to meet internet acquaintance in person. Other respondents are fine with it, but only under their control (if they can supervise all the messages or can join the meeting).
+More than a half of parents (65%) are not ready to allow their child to meet internet acquaintance in person. 35% of respondents are fine with it, but only under their control (if they can supervise all the messages or can join the meeting).
 ### Motivation
 75% of interviewed people find that using badges (junior, senior, owl, bookworm, etc.) in the application will increase children's motivation to read and to share books.
