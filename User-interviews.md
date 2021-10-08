@@ -11,7 +11,7 @@ Good news! Absolute majority of respondents (91,7) replied that their children l
 * share children's books with other parents.
 * do not keep a track of the book they lend. 
 
-Absolute majority (83 %) find it a good idea if their children exchange with their peers.
+Absolute majority (83 %) find it a good idea if their children exchange with their peers. 
 **Among reasons:**
 * children will learn to share with others (found in all respondents 'answers);
 * it will help children to discover common interests;
@@ -24,6 +24,6 @@ Majority of interviewed parents came to Belgium from other countries. The survey
 Around 67% of modern children use smartphone, tablet or a computer (their own or parents').
 
 ### Safety
-More than a half of parents (65%) are not ready to allow their child to meet internet acquaintance in person. 35% of respondents are fine with it, but only under their control (if they can supervise all the messages or can join the meeting).
+More than a half of parents (65%) are not ready to allow their child to meet internet acquaintance in person. 35% of respondents will allow meeting under their control (if they can supervise all the messages or can join the meeting).
 ### Motivation
 75% of interviewed people find that using badges (junior, senior, owl, bookworm, etc.) in the application will increase children's motivation to read and to share books.
