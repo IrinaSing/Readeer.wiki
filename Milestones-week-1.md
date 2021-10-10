@@ -8,5 +8,5 @@
 - [ ] [A project README]()
 - [ ] [Project Constraints]()
 - [x] [User Interviews]()
-- [ ] [User Personas]()
+- [x] [User Personas]()
 - [x] [Team Roles]()
