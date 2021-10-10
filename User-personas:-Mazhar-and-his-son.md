@@ -3,7 +3,7 @@
 
 ## Bio
 **Age:** 37  
-**Location**: Oslo
+**Location**: Oslo  
 **Country of origin:** Turkey  
 **Languages spoken:** Turkish, English, Norwegian  
 **Education:** Master  
