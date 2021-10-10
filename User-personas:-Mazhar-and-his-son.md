@@ -11,7 +11,7 @@
 
 ## Personality
 **Character**: Talkative  
-**Extravert-introvert scale:** 50% - 50%  
+**Extravert-introvert scale:** [+++++-----]  
 **Active-passive:** Focusing on his thesis  
 **Reading activity:** 100 pages/per week  
 
@@ -39,7 +39,7 @@ Mazhar is in search of people who sell or lend Turkish books in his neighborhood
 
 ## Personality
 **Character:** Shy  
-**Extravert-introvert scale:** 50% - 50%  
+**Extravert-introvert scale:** [+++++-----]   
 **Hobbies:** Going to parks  
 **Active-passive:** Shy at school  
 **Reading activity:** 30 pages/per week (he reads in Norwegian, parents are reading in Turkish)  
