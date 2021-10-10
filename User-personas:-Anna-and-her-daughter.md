@@ -12,7 +12,7 @@
 ## Personality
 **Hobbies:** cooking, travelling, ecological activism  
 **Character:** organized, cheerful, easy-going, responsible.  
-**Extravert-introvert scale:** 60% - 40%  
+**Extravert-introvert scale:** [++++++----] 
 **Active-passive:** she has active life, always busy  
 **Reading activity:** two books per months  
 
@@ -43,7 +43,7 @@ Anna has 7 children’s books in Dutch (for learning reading letters, short fair
 ## Personality
 **Hobbies:** scouting, dances  
 **Character:** brave, social, do not like inequity  
-**Extravert-introvert scale:** 70% extravert  
+**Extravert-introvert scale:** [+++++++---]  
 **Active-passive:** active at school, but a bit lazy at home.  
 **Reading activity:** 30 pages per week  
 **Uses:** parent’s computer, has her own phone  
