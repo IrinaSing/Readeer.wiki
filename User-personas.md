@@ -13,7 +13,7 @@
 **Active-passive:** Focusing on his thesis  
 **Reading activity:** 100 pages/per week  
 
-## Motivation to use the app
+# Motivation to use the app
 ## Wants and needs
 Mazhar lives in Norway and his son, Murat, is learning Norwegian. Murat learns how to read and write in Norwegian but his parents want him to learn Turkish also. They try to buy books online but the delivery cost is much higher than the price of the books. So they are seeking another way to get Turkish books.
 
@@ -35,10 +35,10 @@ Mazhar is in search of people who sell or lend Turkish books in his neighborhood
 **Education:** Elementary school
 
 ## Personality
-**Character:** Shy
-**Extravert-introvert scale:** 50% - 50%
-**Hobbies:** Going to parks
-**Active-passive:** Shy at school
-**Reading activity:** 30 pages/per week (he reads in Norwegian, parents are reading in Turkish)
-**Uses:** Tablet and smartphone (parents)
-**Motivations:**: Praise from an adult.
+**Character:** Shy  
+**Extravert-introvert scale:** 50% - 50%  
+**Hobbies:** Going to parks  
+**Active-passive:** Shy at school  
+**Reading activity:** 30 pages/per week (he reads in Norwegian, parents are reading in Turkish)  
+**Uses:** Tablet and smartphone (parents')  
+**Motivations:**: Praise from an adult.  
