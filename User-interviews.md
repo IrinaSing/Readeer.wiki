@@ -19,7 +19,7 @@ Absolute majority (83 %) find it a good idea if their children exchange with the
 Majority of interviewed parents came to Belgium from other countries. The survey showed that it is difficult for them to find children's books in mother tongue in a new country. 
 
 ### Books' afterlife
-What happen when children outgrow the books? Most of the parents replied, that they give away books to friends or neighbors. One person answered that they keep books for the future if they plan more children. One person recycles books.
+What happen when children outgrow the books? Most of the parents replied, that they give away books to friends or neighbors. One person answered that they keep books for the future once they plan more children. One person recycles books.
 
 ### Advanced kids
 Around 67% of modern children use smartphone, tablet or a computer (their own or parents').
