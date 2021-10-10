@@ -18,6 +18,9 @@ Absolute majority (83 %) find it a good idea if their children exchange with the
 ### Books in a family's mother tongue
 Majority of interviewed parents came to Belgium from other countries. The survey showed that it is difficult for them to find children's books in mother tongue in a new country. 
 
+### Books' afterlife
+Most of parents replied that they give away books to friends or neighbors. One person answered that they keep books in case they will have more kids in the future. One person recycles books.
+
 ### Advanced kids
 Around 67% of modern children use smartphone, tablet or a computer (their own or parents').
 
