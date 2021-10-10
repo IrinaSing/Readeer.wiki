@@ -34,19 +34,19 @@ Anna has 7 children’s books in Dutch (for learning reading letters, short fair
 ![Persona's photo](https://images.unsplash.com/photo-1534643960519-11ad79bc19df?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=870&q=80)
 
 ## Bio
-**Age:** 9
-**Gender:** female
-**Country of origin:** Belgium
-**Languages spoken:** Dutch
-**Education: **elementary school
+**Age:** 9  
+**Gender:** female  
+**Country of origin:** Belgium  
+**Languages spoken:** Dutch  
+**Education: **elementary school  
 
 ## Personality
-**Hobbies:** scouting, dances
-**Character:** brave, social, do not like inequity
-**Extravert-introvert scale:** 70% extravert
-**Active-passive:** active at school, but a bit lazy at home.
-**Reading activity:** 30 pages per week
-**Uses:** parent’s computer, has her own phone
-**Motivations:**  Praise from a parent, good marks at school.
+**Hobbies:** scouting, dances  
+**Character:** brave, social, do not like inequity  
+**Extravert-introvert scale:** 70% extravert  
+**Active-passive:** active at school, but a bit lazy at home.  
+**Reading activity:** 30 pages per week  
+**Uses:** parent’s computer, has her own phone  
+**Motivations:**  Praise from a parent, good marks at school.  
 
 
