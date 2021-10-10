@@ -20,3 +20,6 @@
 # Could-haves
 
 * As a user, I want to upload user profile picture.
+As a user, I want to add description to the book (as an option instead of comment)
+As a user I want to add the books in my wishlist. So I can take it in the future. 
+As a user I want to see a review of each user registered. So I can trust if I share a book with this person or not.
