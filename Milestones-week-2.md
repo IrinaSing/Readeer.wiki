@@ -12,5 +12,5 @@
 - [x] planning directory  
 - [x] documentation directory  
 - [x] [Deployed "hello world" app (front/back/db)]()
-- [x] [A first-draft Landing Page]() (`org-name.github.io`)
+- [ ] [A first-draft Landing Page]() (`org-name.github.io`)
 - [ ] [Project board with initial backlog]()
