@@ -9,8 +9,8 @@
 - [ ] [Repo README]()  
 - [ ] [DB Schemas]()  
 - [ ] `project-name` - created from [the starter]()  
-- [ ] planning directory  
-- [ ] documentation directory  
-- [ ] [Deployed "hello world" app (front/back/db)]()
-- [ ] [A first-draft Landing Page]() (`org-name.github.io`)
+- [x] planning directory  
+- [x] documentation directory  
+- [x] [Deployed "hello world" app (front/back/db)]()
+- [x] [A first-draft Landing Page]() (`org-name.github.io`)
 - [ ] [Project board with initial backlog]()
