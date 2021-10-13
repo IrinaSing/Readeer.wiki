@@ -30,6 +30,7 @@ will complete the user experience, but are not necessary:
 would be really cool ... if there's time:
 - As a user-reader, I want to see **how many books** are available on your website, so that I could be motivated to use the app and search for interesting books.
 - As a user-reader, I want to see **examples of the books** are available on your website, so that I could be motivated to use the app.
+- As an interested user, I want to see links to your **social network accounts**(if there are any) in the footer, so that I could stay in contact and receive news on updates of the app.
 
 
 ## Story Sequencing diagram
