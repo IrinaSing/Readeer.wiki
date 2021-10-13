@@ -23,6 +23,7 @@ are necessary for basic usability:
 ## Should-Haves
 
 will complete the user experience, but are not necessary:
+- As any type of user, I want to see **search bar**, so that I could check if there is a book interesting for me in your database.
 - As any type of user, I want to see **introducing video** about your app, so that I could understand better what your app is, and to be inspired to use it. 
 
 ## Could-Haves
