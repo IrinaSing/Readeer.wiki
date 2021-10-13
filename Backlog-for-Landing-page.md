@@ -18,6 +18,8 @@ are necessary for basic usability:
 - As any type of user, I want to read **how I can use** your app, so that I could decide if it will help me to **reach my goals**. 
 - As an interested user, I want to read** User Agreements**, so that I could learn about **misusage** of the app and how to avoid it.
 
+- As any type of user, I want to have **Footer** with button **Contact us**, so that I could ask more about the project or to **report abuse**.
+
 ## Should-Haves
 
 will complete the user experience, but are not necessary:
@@ -28,6 +30,7 @@ will complete the user experience, but are not necessary:
 would be really cool ... if there's time:
 - As a user-reader, I want to see **how many books** are available on your website, so that I could be motivated to use the app and search for interesting books.
 - As a user-reader, I want to see **examples of the books** are available on your website, so that I could be motivated to use the app.
+
 
 ## Story Sequencing diagram
  
