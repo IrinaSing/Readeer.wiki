@@ -1,14 +1,19 @@
-# Backlog
+# Backlog for landing page (About)
 
 A collection of user stories you can choose from. Stories inside of each priority level are not necessarily in order. You and your team will decide when to develop each story by drawing out your [Story Sequencing](#story-sequencing).
 
-User story template by HYF:
-- **user story name**: As a [type of user] I want to [do something] so that [I achieve some goal]
-- Given [context] when [a specific action is performed] then [a set of consequences should occur]
 
 ## Must-Haves
 
 are necessary for basic usability:
+
+- As any type of user, I want to see a **logo** of the application, so that I could identify your service.
+- As any type of user, I want to see a **header** of the application, so that I could access the functions of your service.
+- As any type of user, I want to see a **buttons Sign In and Sign Up** inside the header, so that I could start using your service.
+
+- As any type of user, I want to read **what** Readeer app is, to decide whether I want to use it.
+- As any type of user, I want to read **for whom** Readeer app is, to understand if it might be useful for me.
+- As any type of user, I want to read what are the **goals of the project**, so that I could be assured that it is **beneficial** to use your service.
 
 ## Should-Haves
 
