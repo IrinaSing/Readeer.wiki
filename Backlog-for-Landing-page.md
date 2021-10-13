@@ -4,7 +4,7 @@ A collection of user stories you can choose from. Stories inside of each priorit
 
 User story template by HYF:
 - **user story name**: As a [type of user] I want to [do something] so that [I achieve some goal]
-  - Given [context] when [a specific action is performed] then [a set of consequences should occur]
+- Given [context] when [a specific action is performed] then [a set of consequences should occur]
 
 ## Must-Haves
 
