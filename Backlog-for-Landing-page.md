@@ -16,7 +16,7 @@ are necessary for basic usability:
 - As any type of user, I want to read **for whom** Readeer app is, to understand if it might be **useful** personally for me.
 - As any type of user, I want to read what are the **goals of the project**, so that I could be assured that it is **beneficial** to use your service.
 - As any type of user, I want to read **how I can use** your app, so that I could decide if it will help me to **reach my goals**. 
-- As an interested user, I want to read** User Agreements**, so that I could learn about **misusage** of the app and how to avoid it.
+- As an interested user, I want to read **User Agreements**, so that I could learn about **misusage** of the app and how to avoid it.
 
 - As any type of user, I want to have **Footer** with button **Contact us**, so that I could ask more about the project or to **report abuse**.
 
