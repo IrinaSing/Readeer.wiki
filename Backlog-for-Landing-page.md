@@ -21,11 +21,13 @@ are necessary for basic usability:
 ## Should-Haves
 
 will complete the user experience, but are not necessary:
-
+- As any type of user, I want to see **introducing video** about your app, so that I could understand better what your app is, and to be inspired to use it. 
 
 ## Could-Haves
 
 would be really cool ... if there's time:
+- As a user-reader, I want to see **how many books** are available on your website, so that I could be motivated to use the app and search for interesting books.
+- As a user-reader, I want to see **examples of the books** are available on your website, so that I could be motivated to use the app.
 
 ## Story Sequencing diagram
  
