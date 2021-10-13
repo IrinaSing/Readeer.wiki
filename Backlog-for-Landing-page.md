@@ -1,4 +1,5 @@
 # Backlog for landing page (About)
+## The purpose of the page is to introduce it to potential user
 
 A collection of user stories you can choose from. Stories inside of each priority level are not necessarily in order. You and your team will decide when to develop each story by drawing out your [Story Sequencing](#story-sequencing).
 
