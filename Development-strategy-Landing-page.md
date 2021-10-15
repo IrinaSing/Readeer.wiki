@@ -1,29 +1,46 @@
 # Must-haves
-## Header (dynamic)
-- [ ] Logo element + name of the app
-- [ ] Log in
-- [ ] Register
+## Header (dynamic component) / navbar
+- [ ] Logo element + name of the app on the left
+- [ ] Log in button on the right / Log out
+- [ ] Register button on the right
 
-## Navbar with links to sections (static)
+## Search bar (dynamic component)
+- [ ] Search bar 
+- [ ] Name of the book, author or ISBN
+https://mdbootstrap.com/docs/standard/forms/search/
+
+## Navbar with links to sections (static) just for Landing
  
 ## Section Introduction(static)
-- [ ] H1 "What is Readeer?" + H3 with description
-- [ ] img
+- [ ] Two columns flex or grids
+- [ ] img 75%
+- [ ] H1 "What is Readeer?" + H3 with description  25%
+- [ ] paragraph with a text  25%
 
 ## Section "Will it be useful for me?" (static)
+- [ ] div
+- [ ] Centered
+- [ ] icons parent, child
 - [ ] H1 "Will it be useful for me?"
-- [ ] paragraph with a text
-- [ ] img
+- [ ] paragraph with a text 
+
 
 ## Section "Goals of the project" (static)
+- [ ] H1 "Goals of the project"
+- [ ] H3 "Readeer promotes reading.."
+- [ ] 2 columns
+
+- [ ] first column
 - [ ] Icon with social meaning
 - [ ] H2 "Social benefits"
 - [ ] paragraph with text
 
+- [ ] second column
 - [ ] Icon with coins
 - [ ] H2 "Saving money"
 - [ ] paragraph with text
 
+- [ ] second column
 - [ ] icon with leaf
 - [ ] H2 "Care for the environment"
 - [ ] paragraph with text
@@ -32,10 +49,6 @@
 - [ ] H1 "How to use the app?"
 - [ ] List
 
-## Section "Terms and agreements" (static)
-- [ ] H1 "Terms and agreements"
-- [ ] list
-
 # Should-haves
-- [ ] Search bar (dynamic)
+
 # Could-haves
