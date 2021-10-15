@@ -11,6 +11,7 @@
 * As a user, I want to change my password
 * As a user,I want to see the details (title, writer etc. )of the books
 * As a user,I want to see the users who wants to exchange this partucular books
+* As any type of user, I want to have **Footer** with button **Contact us**, so that I could ask more about the project or to **report abuse**.
 
 # Should-haves
 
