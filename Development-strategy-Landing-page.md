@@ -13,7 +13,7 @@
 - [ ] paragraph with a text
 - [ ] img
 
-## Section "Goals of the project"
+## Section "Goals of the project" (static)
 - [ ] Icon with social meaning
 - [ ] H2 "Social benefits"
 - [ ] paragraph with text
@@ -26,14 +26,14 @@
 - [ ] H2 "Care for the environment"
 - [ ] paragraph with text
 
-## Section "How to use the app?"
+## Section "How to use the app?" (static)
 - [ ] H1 "How to use the app?"
 - [ ] List
 
-## Section "Terms and agreements"
+## Section "Terms and agreements" (static)
 - [ ] H1 "Terms and agreements"
 - [ ] list
 
 # Should-haves
-- [ ] Search bar
+- [ ] Search bar (dynamic)
 # Could-haves
