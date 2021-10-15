@@ -1,5 +1,6 @@
 # Must-Haves
 
+* As any type of user, I want to see a logo of the application, so that I could identify your service.
 * As a user, I want to search for books that I want to take from other users.
 * As a user, I want to contact other users to exchange books or take a book.
 * As a user, I want to register for application
