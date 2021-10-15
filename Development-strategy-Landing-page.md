@@ -10,7 +10,7 @@
 
 ## Section "Will it be useful for me?" (static)
 - [ ] H1 "Will it be useful for me?"
-- [ ] <p> with a text
+- [ ] paragraph with a text
 - [ ] img
 
 ## Section "Goals of the project"
