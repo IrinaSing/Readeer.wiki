@@ -52,3 +52,10 @@ https://mdbootstrap.com/docs/standard/forms/search/
 # Should-haves
 
 # Could-haves
+
+## Animation section
+- [ ] Video to present the project (also for final presentation).
+
+## Statistic section Books showcase (dynamic)
+- [ ] H3 which renders number of books available
+- [ ] 4 examples of books (picture, name, author) rendered from database randomly.
