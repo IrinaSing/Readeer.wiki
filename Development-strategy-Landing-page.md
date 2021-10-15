@@ -26,6 +26,14 @@
 - [ ] H2 "Care for the environment"
 - [ ] paragraph with text
 
+## Section "How to use the app?"
+- [ ] H1 "How to use the app?"
+- [ ] List
+
+## Section "Terms and agreements"
+- [ ] H1 "Terms and agreements"
+- [ ] list
+
 # Should-haves
 - [ ] Search bar
 # Could-haves
