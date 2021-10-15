@@ -4,7 +4,7 @@
 - [ ] Log in
 - [ ] Register
 
-## Navbar with links to sections
+## Navbar with links to sections (static)
  
 ## Section Introduction(static)
 - [ ] H1 "What is Readeer?" + H3 with description
