@@ -3,6 +3,8 @@
 - [ ] Logo element + name of the app
 - [ ] Log in
 - [ ] Register
+
+## Navbar with links to sections
  
 ## Section Introduction(static)
 - [ ] H1 "What is Readeer?" + H3 with description
