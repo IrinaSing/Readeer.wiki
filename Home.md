@@ -33,10 +33,11 @@ But also, books are completely reusable. Thus, book sharing is an ecological way
 # How to use the app?
 * To use the app you have to create an account. 
 * Add books that you want to exchange to your profile.
-* Search for interesting books in your neighbourhood.
+* Search for interesting books in your neighborhood.
 * Did you find something interesting? Offer a swap to the owner of the book or request to take it away!
-* Contact the book owner to set up the swap meeting somewhere in the neighbourhood.
-* Terms and agreements
+* Contact the book owner to set up the swap meeting somewhere in the neighborhood.
+
+# Terms and agreements
 * You can not sell books here. Readeer can only be used for book swaps and giveaways. The app usage is completely free of cost.
 * Readeer was created for local swap by personal meeting. We do not provide a possibility to process the postal exchange.
 * We encourage book exchange between children but for safety reasons we strongly recommend to use it only under parents’ control. 
