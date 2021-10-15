@@ -16,15 +16,15 @@
 ## Section "Goals of the project"
 - [ ] Icon with social meaning
 - [ ] H2 "Social benefits"
-- [ ] <p> with text
+- [ ] paragraph with text
 
 - [ ] Icon with coins
 - [ ] H2 "Saving money"
-- [ ] <p> with text
+- [ ] paragraph with text
 
-- [ ] Icon with leaf
+- [ ] icon with leaf
 - [ ] H2 "Care for the environment"
-- [ ] <p> with text
+- [ ] paragraph with text
 
 # Should-haves
 - [ ] Search bar
