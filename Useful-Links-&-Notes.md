@@ -5,13 +5,13 @@ https://balsamiq.cloud/s7meqta/pag5r87/rF0F9
 https://drive.google.com/drive/folders/1g0hn4AfH0CVCouNmc-o2zFNL1Dmu2PaA
 
 # Illustrations
-Cartoon reading https://www.freepik.com/search?dates=any&format=search&page=1&query=cartoon%20reading&selection=1&sort=popular&type=vector
+Cartoon reading https://www.freepik.com/search?dates=any&format=search&page=1&query=cartoon%20reading&selection=1&sort=popular&type=vector  
 Different animals reading
-https://www.freepik.com/free-vector/smart-animals-glasses-reading-books-flat-set_12699837.htm#page=1&query=cartoon%20reading&position=3&from_view=search
+https://www.freepik.com/free-vector/smart-animals-glasses-reading-books-flat-set_12699837.htm#page=1&query=cartoon%20reading&position=3&from_view=search  
 Illustration with book, pirate and island
-https://www.freepik.com/free-vector/pirate-story-book_832465.htm#page=1&query=cartoon%20reading&position=49&from_view=search
+https://www.freepik.com/free-vector/pirate-story-book_832465.htm#page=1&query=cartoon%20reading&position=49&from_view=search  
 children are reading
-https://www.freepik.com/free-vector/sticker-template-with-muslim-boy-girl-reading-book_16511590.htm#page=1&query=cartoon%20reading&position=45&from_view=search
+https://www.freepik.com/free-vector/sticker-template-with-muslim-boy-girl-reading-book_16511590.htm#page=1&query=cartoon%20reading&position=45&from_view=search  
 
 
 # Book picture from google
