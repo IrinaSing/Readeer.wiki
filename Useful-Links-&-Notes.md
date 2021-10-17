@@ -1,7 +1,7 @@
 # Design 
 https://balsamiq.cloud/s7meqta/pag5r87/rF0F9
 
-# Icons that can we use 
+# Icons that we can use 
 https://drive.google.com/drive/folders/1g0hn4AfH0CVCouNmc-o2zFNL1Dmu2PaA
 
 # Book picture from google
