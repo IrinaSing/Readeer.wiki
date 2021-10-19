@@ -19,3 +19,6 @@ https://www.freepik.com/free-vector/sticker-template-with-muslim-boy-girl-readin
 const result= 'https://www.googleapis.com/books/v1/volumes?q=flowers+inauthor:keyes';
 const thumbnailURL = result.items[0].volumeInfo.imageLinks.thumbnail;
 
+# How to Use the repo and routes
+recordings from 19.10.2021 zoom meeting:
+https://drive.google.com/drive/folders/15fMQCaV9LpppPrdX6b078OVpH29Du_Ro?usp=sharing
