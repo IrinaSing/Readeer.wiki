@@ -4,6 +4,13 @@ https://www.figma.com/file/AhL5isGJTwECjsN50jdOB6/Readeer-team-library?node-id=0
 
 https://balsamiq.cloud/s7meqta/pag5r87/rF0F9
 
+
+# Video and Animation Links
+
+https://www.animaker.com/features
+
+https://spark.adobe.com/
+
 # Icons that we can use 
 https://drive.google.com/drive/folders/1g0hn4AfH0CVCouNmc-o2zFNL1Dmu2PaA
 
@@ -22,11 +29,6 @@ https://www.freepik.com/free-vector/sticker-template-with-muslim-boy-girl-readin
 const result= 'https://www.googleapis.com/books/v1/volumes?q=flowers+inauthor:keyes';
 const thumbnailURL = result.items[0].volumeInfo.imageLinks.thumbnail;
 
-# Video and Animation Links
-
-https://www.animaker.com/features
-
-https://spark.adobe.com/
 
 
 # How to Use the repo and routes
