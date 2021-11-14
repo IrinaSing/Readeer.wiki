@@ -1,3 +1,6 @@
+# Final Presentation
+https://docs.google.com/presentation/d/1zFImVwaempjOfJxNMa4OpYKC-jBezoFXAL5j6tQA0MA/edit#slide=id.g1017fe09f07_0_43
+
 # Design 
 
 https://www.figma.com/file/AhL5isGJTwECjsN50jdOB6/Readeer-team-library?node-id=0%3A1
