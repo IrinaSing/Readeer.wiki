@@ -35,11 +35,11 @@ const thumbnailURL = result.items[0].volumeInfo.imageLinks.thumbnail;
 recordings from 19.10.2021 zoom meeting:
 https://drive.google.com/drive/folders/15fMQCaV9LpppPrdX6b078OVpH29Du_Ro?usp=sharing
 
-#costum bootstrap css :
-primary: #1E78C7;
-secondary: default;
-success: #BCC71E;
-info: #7D9FFB;
-warning: #FFEB92;
-danger: #F85F36;
-light: #FFF7F0;
+# costum bootstrap css :
+- primary: #1E78C7;
+- secondary: default;
+- success: #BCC71E;
+- info: #7D9FFB;
+- warning: #FFEB92;
+- danger: #F85F36;
+- light: #FFF7F0;
